@@ -30,14 +30,9 @@ before relying on them.
 
 ## Third-party data
 
-Kimi's word list is built from data published by other projects, under their own licences:
-
-- [Coptic SCRIPTORIUM](https://copticscriptorium.org) corpora, licensed
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- The [KELLIA Coptic lexicon](https://coptic-dictionary.org) by BBAW and DDGLC, licensed
-  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-
-Nothing in these terms limits the rights those licences give you over that data.
+Kimi's word list is built from the [Coptic SCRIPTORIUM](https://copticscriptorium.org) corpora,
+licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Nothing in these terms limits
+the rights that licence gives you over that data.
 
 ## Ownership
 
