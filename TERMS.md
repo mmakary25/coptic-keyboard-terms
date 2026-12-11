@@ -31,12 +31,17 @@ before relying on them.
 ## Third-party data
 
 Kimi's word list is built from the [Coptic SCRIPTORIUM](https://copticscriptorium.org) corpora,
-licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Nothing in these terms limits
-the rights that licence gives you over that data.
+licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and includes word forms adapted
+from the [KELLIA Comprehensive Coptic Lexicon](https://doi.org/10.17169/refubium-2333) v1.2 by BBAW
+and DDGLC, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Kimi's word list is available under CC BY-SA 4.0. Nothing in these terms limits the rights those
+licences give you over that data, including extracting and reusing the word list.
 
 ## Ownership
 
-Apart from the third-party data above, the app, its design and its name belong to Mina Makary.
+Apart from the word list and third-party data above, the app, its design and its name belong to
+Mina Makary.
 Please don't copy, resell or redistribute the app, or publish modified copies of it.
 
 ## No warranty
